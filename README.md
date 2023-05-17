@@ -3,6 +3,7 @@
 Simple VCardBuilder. With the help of this class you are easyly able to create VCard-Files.
 
 ## Version
+
 > v1.0.0
 
 ### The versioning undergoes following rules
