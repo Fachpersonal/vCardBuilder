@@ -1,6 +1,6 @@
 # VCardBuilder
 
-Simple VCardBuilder. With the help of this class you are easyly able to create VCard-Files.
+Simple VCardBuilder. With the help of this class you are easyly able to create VCard-Files in php!.
 
 ## Version
 
