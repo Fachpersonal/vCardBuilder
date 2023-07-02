@@ -1,0 +1,21 @@
+deploy_experimental:
+  image: dotsunited/git-ftp
+  stage: deploy
+  only:
+    - experimental 
+  environment:
+    name: staging
+    url: http://falscheridiot.dotsunited.de/experimental/nextools/tools/vcardbuilder/
+  script:
+    - git ftp push -v --auto-init --remote-root /experimental/tools/vcardbuilder/ --user $FTP_DEPLOY_USER --passwd $FTP_DEPLOY_PASSWORD $FTP_DEPLOY_HOST
+
+deploy_production:
+  image: dotsunited/git-ftp
+  stage: deploy
+  only:
+    - master 
+  environment:
+    name: production
+    url: http://falscheridiot.dotsunited.de/production/nextools/tools/vcardbuilder/
+  script:
+    - git ftp push -v --auto-init --remote-root /production/tools/vcardbuilder/ --user $FTP_DEPLOY_USER --passwd $FTP_DEPLOY_PASSWORD $FTP_DEPLOY_HOST
