@@ -35,7 +35,7 @@ $vcard->build($path);
 
 ## Integrate vCardBuilder with GravityForms
 
-This will temporarily create a .vcf File with gets attached to the email which the administrator recieves. After that the file immediately gets deleted. (If you want to avoid it leave out the `delete_vcard() function and add_action('gform_after_submission_1', 'delete_vcard', 10, 2)`)
+This will temporarily create a .vcf File whitc gets attached to an email which the administrator recieves. After that the file gets immediately deleted. (If you want to avoid it leave out the `delete_vcard() function and add_action('gform_after_submission_1', 'delete_vcard', 10, 2)`)
 
 To achieve this result add the following to the `functions.php`
 
